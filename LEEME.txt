@@ -1,0 +1,89 @@
+INGLÉS DE BOLSILLO - versión instalable
+=======================================
+
+Esta carpeta contiene la app completa. No necesita cuenta de Claude ni conexión
+a internet para funcionar: lecciones, diálogos, lecturas y audios, vocabulario,
+diccionario, frases útiles, repaso y exámenes van dentro de index.html.
+
+
+OPCIÓN A: usarla en la computadora, sin publicar nada
+------------------------------------------------------
+1. Descomprime la carpeta en un lugar fijo (por ejemplo, Documentos).
+2. Abre index.html con Chrome o Edge (doble clic).
+3. El progreso se guarda en ese navegador. Guarda un respaldo de vez en
+   cuando: icono de Ajustes (arriba a la derecha) > "Respaldo del progreso".
+
+Así no se instala en el celular ni funciona el micrófono; para eso hace falta
+la opción B.
+
+
+OPCIÓN B: publicarla gratis para usarla en el celular y la computadora
+-----------------------------------------------------------------------
+Para instalarse, la app tiene que estar en una dirección web segura (https).
+Con GitHub Pages, gratuito para repositorios públicos:
+
+1. Crea una cuenta en https://github.com (si no tienes).
+2. Arriba a la derecha, abre el menú "+" y elige "New repository".
+   - Nombre: por ejemplo ingles-de-bolsillo
+   - Déjalo en "Public" y pulsa "Create repository".
+3. En la página del repositorio elige "uploading an existing file" (o
+   "Add file" > "Upload files") y arrastra TODOS los archivos que están
+   dentro de esta carpeta (no la carpeta misma): index.html, sw.js,
+   manifest.webmanifest, los tres iconos .png y los .txt.
+   Pulsa "Commit changes".
+4. Entra a "Settings" > "Pages".
+5. En "Build and deployment", en "Source" elige "Deploy from a branch".
+   En "Branch" elige "main" y la carpeta "/ (root)", y pulsa "Save".
+6. Espera unos minutos (hasta 10). La app quedará en:
+   https://TU-USUARIO.github.io/ingles-de-bolsillo/
+
+Importante: en un repositorio público, cualquiera con la dirección puede abrir
+la app. No contiene datos de nadie: el progreso se queda en cada dispositivo.
+
+
+INSTALARLA
+----------
+Abre la dirección del paso 6 en cada dispositivo, con internet:
+
+- Android (Chrome): menú de los tres puntos > "Instalar app" (o "Agregar a
+  la pantalla principal"). También aparece en Ajustes > "Instalar".
+- iPhone o iPad (Safari): botón Compartir > "Agregar a inicio".
+- Computadora (Chrome o Edge): icono de instalar en la barra de direcciones.
+
+Después de abrirla una vez con internet, funciona sin conexión.
+
+
+PASAR EL PROGRESO DE UN DISPOSITIVO A OTRO
+-------------------------------------------
+Cada dispositivo guarda su propio progreso. Para moverlo:
+1. Donde está tu avance: Ajustes > "Guardar o importar un respaldo" >
+   "Guardar archivo de respaldo" (o "Mostrar como texto" y cópialo).
+2. En el otro dispositivo, la misma pantalla: elige el archivo o pega el texto.
+El respaldo se combina con lo que haya; no borra nada.
+
+
+QUÉ CAMBIA FRENTE A LA VERSIÓN DENTRO DE CLAUDE
+------------------------------------------------
+- No hay tutor de conversación, ni corrección de Claude, ni "Crear ejercicios
+  nuevos": esas funciones necesitan a Claude.
+- El audio usa la voz en inglés de cada dispositivo. En Ajustes se puede
+  elegir otra voz y una velocidad más lenta, y también el modo claro u oscuro.
+- El micrófono funciona solo en Chrome, Edge y Safari, con la app publicada en
+  https. Ese reconocimiento de voz es del navegador y puede enviar el audio a
+  sus servidores para transcribirlo.
+- En "Pronunciación" (Curso > Temas especiales) puedes grabarte y oírte junto
+  al modelo; la grabación no se guarda ni sale del dispositivo.
+
+
+ACTUALIZARLA
+------------
+Sube otra vez index.html y sw.js al repositorio (reemplazando los anteriores).
+La app instalada se actualiza sola la próxima vez que se abra con conexión; el
+progreso se conserva.
+
+
+CRÉDITOS
+--------
+Tipografía: Atkinson Hyperlegible Next, bajo la licencia SIL Open Font License
+(incluida en LICENCIA-TIPOGRAFIA.txt). El contenido del curso es original y se
+elaboró con apoyo de inteligencia artificial.
